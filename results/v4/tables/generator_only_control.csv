@@ -1,0 +1,6 @@
+test,generator_only_auroc,same_generator_share_conflict,same_generator_share_agreement
+T_RL,0.5,0.0,0.0
+T_GS,0.5,1.0,1.0
+T_GX,0.5,0.0,0.0
+T_LL_OLD,1.0,0.977296181630547,0.0
+T_ALIAS,0.5,0.0,0.0

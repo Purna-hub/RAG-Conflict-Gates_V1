@@ -1,0 +1,21 @@
+digraph G {
+  rankdir=LR; nodesep=0.25; ranksep=0.35; fontname="Helvetica";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, penwidth=1.2];
+  edge [fontname="Helvetica", fontsize=9, color="#444444"];
+  subgraph cluster_data { label="Data"; fontsize=11; style="rounded,dashed"; color="#888888";
+    cqa [label="conflictQA\n(PopQA, 8 LLM files)", fillcolor="#DCE9F5"];
+    rgb [label="RGB en_fact\n(replication)", fillcolor="#DCE9F5"];
+    clean [label="Clean filter: 2,851 q\n(300 dev, 2,551 eval)", fillcolor="#E8E8E8"]; }
+  subgraph cluster_build { label="Paired construction"; fontsize=11; style="rounded,dashed"; color="#888888";
+    sub [label="SUB: substituted\nnear-copy", fillcolor="#F6E3C6"];
+    ind [label="IND: independently\nwritten", fillcolor="#F6E3C6"];
+    ctrl [label="Controls: non-answer\nedit, style-matched", fillcolor="#F6E3C6"]; }
+  subgraph cluster_gate { label="Gates (CPU, no LLM)"; fontsize=11; style="rounded,dashed"; color="#888888";
+    base [label="Baselines: near-dup,\ncoherence, mismatch,\nLR / GBM", fillcolor="#E4F1DF"];
+    prop [label="Proposed: RASA\n+ SCAG+", fillcolor="#C9E6C0"]; }
+  eval [label="Question-grouped\n5-fold CV x 5 seeds", fillcolor="#EADCF2"];
+  stats [label="AUROC, paired\nbootstrap, Welch, Holm", fillcolor="#EADCF2"];
+  cqa -> clean; clean -> sub; clean -> ind; clean -> ctrl;
+  sub -> base [label="train (STD/SCT)"]; sub -> prop; ind -> eval [label="unseen test"]; ctrl -> eval;
+  base -> eval; prop -> eval; rgb -> eval [label="zero-shot"]; eval -> stats;
+}

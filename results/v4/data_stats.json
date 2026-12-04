@@ -1,0 +1,12 @@
+{
+  "primary_unique": 7208,
+  "kept": 2642,
+  "pm_no_gold": 3532,
+  "cm_has_gold": 783,
+  "slot_is_gold": 1,
+  "slot_empty": 41,
+  "pm_no_subject": 209,
+  "eval_questions": 2420,
+  "dev_questions": 222,
+  "mode": "transductive"
+}

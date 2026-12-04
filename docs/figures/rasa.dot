@@ -1,0 +1,17 @@
+digraph R {
+  rankdir=LR; nodesep=0.3; ranksep=0.35; fontname="Helvetica";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, penwidth=1.2];
+  edge [fontname="Helvetica", fontsize=9, color="#444444"];
+  q [label="Question q", fillcolor="#DCE9F5"];
+  E [label="Evidence set E\n(k = 4 passages)", fillcolor="#DCE9F5"];
+  relq [label="Relation schema\n(director, capital, ...)", fillcolor="#F6E3C6"];
+  top [label="Two passages most\nabout the subject", fillcolor="#E8E8E8"];
+  ca [label="Typed candidates\nfrom passage A", fillcolor="#E4F1DF"];
+  cb [label="Typed candidates\nfrom passage B", fillcolor="#E4F1DF"];
+  sup [label="Cross-support:\nleast-supported of\ntop-2, both ways", fillcolor="#C9E6C0"];
+  sc [label="Conflict score\ns = cov x (1 - sup)", fillcolor="#EADCF2"];
+  dec [label="ANSWER / FLAG", shape=box, fillcolor="#FFFFFF"];
+  q -> relq; q -> top; E -> top; relq -> ca [label="cue words, type"]; relq -> cb;
+  top -> ca [label="A"]; top -> cb [label="B"]; ca -> sup; cb -> sup; top -> sc [label="subject coverage"];
+  sup -> sc; sc -> dec [label="threshold"];
+}

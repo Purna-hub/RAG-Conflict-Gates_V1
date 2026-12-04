@@ -1,0 +1,59 @@
+{
+ "train_conds": [
+  "GS_AGREE",
+  "GS_CONF",
+  "GX_AGREE",
+  "GX_CONF",
+  "IND_CONF",
+  "SUB_CONF",
+  "SUB_EDIT",
+  "WL_AGREE"
+ ],
+ "per_seed": {
+  "0": {
+   "n_train_sets": 1075,
+   "coef_std": [
+    0.3406,
+    0.1277
+   ],
+   "intercept": 0.0552,
+   "dev_auroc_in_sample": 0.5986
+  },
+  "1": {
+   "n_train_sets": 1076,
+   "coef_std": [
+    0.261,
+    0.0759
+   ],
+   "intercept": 0.0484,
+   "dev_auroc_in_sample": 0.5627
+  },
+  "2": {
+   "n_train_sets": 1076,
+   "coef_std": [
+    0.2811,
+    0.168
+   ],
+   "intercept": 0.0505,
+   "dev_auroc_in_sample": 0.587
+  },
+  "3": {
+   "n_train_sets": 1075,
+   "coef_std": [
+    0.2437,
+    0.203
+   ],
+   "intercept": 0.0512,
+   "dev_auroc_in_sample": 0.5972
+  },
+  "4": {
+   "n_train_sets": 1077,
+   "coef_std": [
+    0.2442,
+    0.1288
+   ],
+   "intercept": 0.0463,
+   "dev_auroc_in_sample": 0.5849
+  }
+ }
+}

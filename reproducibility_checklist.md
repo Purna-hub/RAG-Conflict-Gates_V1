@@ -1,0 +1,12 @@
+# Reproducibility checklist
+- [x] Code, configs and exact commands released (README, Makefile, results/README.md)
+- [x] Data download pinned to commits, with SHA-256 verification of every data file (`scripts/download_data.sh`)
+- [x] Seeds fixed (0-4) for construction, folds and models; 5 seeds reported with s.d. and 95% clustered intervals
+- [x] Question-grouped splits; no question in both train and test; development questions never evaluated
+- [x] Learned gates tuned on inner validation of training folds only; every configuration logged (tuning_log.jsonl, 575)
+- [x] Baselines re-implemented on identical instances; the mismatch comparator is labelled a heuristic-only ablation
+- [x] GPU baselines (NLI, NLI+mismatch hybrid) and gated generation run on the exported identical instances; outputs released
+- [x] Statistics: question-clustered bootstrap (seeds averaged per replicate), Wald test from bootstrap SE, Holm correction
+- [x] Post hoc analyses labelled as such (coverage-matched NLI policies)
+- [x] Unit tests (20) and smoke test; tests run with or without rank_bm25
+- [x] Negative and null results reported (false-only, RGB, CONFLICTS vs length)

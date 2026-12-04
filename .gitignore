@@ -1,0 +1,7 @@
+data/raw/
+__pycache__/
+*.pyc
+.venv/
+gpu_out/
+.pytest_cache/
+.ruff_cache/

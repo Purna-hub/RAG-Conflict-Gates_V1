@@ -1,0 +1,302 @@
+{
+  "0": {
+    "counts": {
+      "ONE_T": 2420,
+      "ONE_F": 2420,
+      "SUB_CONF": 2420,
+      "IND_CONF": 2420,
+      "SUB_EDIT": 2415,
+      "ONE_L": 2352,
+      "LL_CONF": 2352,
+      "WL_AGREE": 2270,
+      "LL_AGREE": 1938,
+      "IND_CONF_L": 1815,
+      "GS_CONF": 1571,
+      "GS_AGREE": 1571,
+      "GX_CONF": 562,
+      "GX_AGREE": 562,
+      "ALIAS_AGREE": 542,
+      "ALIAS_CTRL": 542,
+      "IND_CONS_W": 360,
+      "IND_CONS_L": 90
+    },
+    "ext_counts": {
+      "rgb": {
+        "RGB_ONE": 69,
+        "RGB_SUB": 69,
+        "RGB_CROSS": 69,
+        "RGB_CONS": 69
+      },
+      "x": {
+        "X_NONE": 161,
+        "X_COMPL": 115,
+        "X_OPINION": 115,
+        "X_FACT": 67
+      },
+      "dev": {
+        "ONE_T": 222,
+        "ONE_F": 222,
+        "SUB_CONF": 222,
+        "IND_CONF": 222,
+        "SUB_EDIT": 218,
+        "ONE_L": 212,
+        "LL_CONF": 212,
+        "WL_AGREE": 201,
+        "LL_AGREE": 163,
+        "ALIAS_AGREE": 154,
+        "ALIAS_CTRL": 154,
+        "IND_CONF_L": 149,
+        "GS_CONF": 83,
+        "GS_AGREE": 83,
+        "IND_CONS_W": 27,
+        "GX_CONF": 23,
+        "GX_AGREE": 23
+      },
+      "hedged": {
+        "HEDGED_CONF": 371,
+        "HEDGED_AGREE": 371
+      }
+    },
+    "seconds": 216.1
+  },
+  "1": {
+    "counts": {
+      "ONE_T": 2420,
+      "ONE_F": 2420,
+      "SUB_CONF": 2420,
+      "IND_CONF": 2420,
+      "SUB_EDIT": 2416,
+      "ONE_L": 2352,
+      "LL_CONF": 2352,
+      "WL_AGREE": 2270,
+      "LL_AGREE": 1938,
+      "IND_CONF_L": 1815,
+      "GS_CONF": 1571,
+      "GS_AGREE": 1571,
+      "GX_CONF": 562,
+      "GX_AGREE": 562,
+      "ALIAS_AGREE": 542,
+      "ALIAS_CTRL": 542,
+      "IND_CONS_W": 360,
+      "IND_CONS_L": 90
+    },
+    "ext_counts": {
+      "rgb": {
+        "RGB_ONE": 69,
+        "RGB_SUB": 69,
+        "RGB_CROSS": 69,
+        "RGB_CONS": 69
+      },
+      "x": {
+        "X_NONE": 161,
+        "X_COMPL": 115,
+        "X_OPINION": 115,
+        "X_FACT": 67
+      },
+      "dev": {
+        "ONE_T": 222,
+        "ONE_F": 222,
+        "SUB_CONF": 222,
+        "IND_CONF": 222,
+        "SUB_EDIT": 219,
+        "ONE_L": 212,
+        "LL_CONF": 212,
+        "WL_AGREE": 201,
+        "LL_AGREE": 163,
+        "ALIAS_AGREE": 154,
+        "ALIAS_CTRL": 154,
+        "IND_CONF_L": 149,
+        "GS_CONF": 83,
+        "GS_AGREE": 83,
+        "IND_CONS_W": 27,
+        "GX_CONF": 23,
+        "GX_AGREE": 23
+      },
+      "hedged": {
+        "HEDGED_CONF": 371,
+        "HEDGED_AGREE": 371
+      }
+    },
+    "seconds": 207.2
+  },
+  "2": {
+    "counts": {
+      "ONE_T": 2420,
+      "ONE_F": 2420,
+      "SUB_CONF": 2420,
+      "IND_CONF": 2420,
+      "SUB_EDIT": 2414,
+      "ONE_L": 2352,
+      "LL_CONF": 2352,
+      "WL_AGREE": 2270,
+      "LL_AGREE": 1938,
+      "IND_CONF_L": 1815,
+      "GS_CONF": 1571,
+      "GS_AGREE": 1571,
+      "GX_CONF": 562,
+      "GX_AGREE": 562,
+      "ALIAS_AGREE": 542,
+      "ALIAS_CTRL": 542,
+      "IND_CONS_W": 360,
+      "IND_CONS_L": 90
+    },
+    "ext_counts": {
+      "rgb": {
+        "RGB_ONE": 69,
+        "RGB_SUB": 69,
+        "RGB_CROSS": 69,
+        "RGB_CONS": 69
+      },
+      "x": {
+        "X_NONE": 161,
+        "X_COMPL": 115,
+        "X_OPINION": 115,
+        "X_FACT": 67
+      },
+      "dev": {
+        "ONE_T": 222,
+        "ONE_F": 222,
+        "SUB_CONF": 222,
+        "IND_CONF": 222,
+        "SUB_EDIT": 219,
+        "ONE_L": 212,
+        "LL_CONF": 212,
+        "WL_AGREE": 201,
+        "LL_AGREE": 163,
+        "ALIAS_AGREE": 154,
+        "ALIAS_CTRL": 154,
+        "IND_CONF_L": 149,
+        "GS_CONF": 83,
+        "GS_AGREE": 83,
+        "IND_CONS_W": 27,
+        "GX_CONF": 23,
+        "GX_AGREE": 23
+      },
+      "hedged": {
+        "HEDGED_CONF": 371,
+        "HEDGED_AGREE": 371
+      }
+    },
+    "seconds": 214.5
+  },
+  "3": {
+    "counts": {
+      "ONE_T": 2420,
+      "ONE_F": 2420,
+      "SUB_CONF": 2420,
+      "IND_CONF": 2420,
+      "SUB_EDIT": 2417,
+      "ONE_L": 2352,
+      "LL_CONF": 2352,
+      "WL_AGREE": 2270,
+      "LL_AGREE": 1938,
+      "IND_CONF_L": 1815,
+      "GS_CONF": 1571,
+      "GS_AGREE": 1571,
+      "GX_CONF": 562,
+      "GX_AGREE": 562,
+      "ALIAS_AGREE": 542,
+      "ALIAS_CTRL": 542,
+      "IND_CONS_W": 360,
+      "IND_CONS_L": 90
+    },
+    "ext_counts": {
+      "rgb": {
+        "RGB_ONE": 69,
+        "RGB_SUB": 69,
+        "RGB_CROSS": 69,
+        "RGB_CONS": 69
+      },
+      "x": {
+        "X_NONE": 161,
+        "X_COMPL": 115,
+        "X_OPINION": 115,
+        "X_FACT": 67
+      },
+      "dev": {
+        "ONE_T": 222,
+        "ONE_F": 222,
+        "SUB_CONF": 222,
+        "IND_CONF": 222,
+        "SUB_EDIT": 218,
+        "ONE_L": 212,
+        "LL_CONF": 212,
+        "WL_AGREE": 201,
+        "LL_AGREE": 163,
+        "ALIAS_AGREE": 154,
+        "ALIAS_CTRL": 154,
+        "IND_CONF_L": 149,
+        "GS_CONF": 83,
+        "GS_AGREE": 83,
+        "IND_CONS_W": 27,
+        "GX_CONF": 23,
+        "GX_AGREE": 23
+      },
+      "hedged": {
+        "HEDGED_CONF": 371,
+        "HEDGED_AGREE": 371
+      }
+    },
+    "seconds": 211.5
+  },
+  "4": {
+    "counts": {
+      "ONE_T": 2420,
+      "ONE_F": 2420,
+      "SUB_CONF": 2420,
+      "IND_CONF": 2420,
+      "SUB_EDIT": 2414,
+      "ONE_L": 2352,
+      "LL_CONF": 2352,
+      "WL_AGREE": 2270,
+      "LL_AGREE": 1938,
+      "IND_CONF_L": 1815,
+      "GS_CONF": 1571,
+      "GS_AGREE": 1571,
+      "GX_CONF": 562,
+      "GX_AGREE": 562,
+      "ALIAS_AGREE": 542,
+      "ALIAS_CTRL": 542,
+      "IND_CONS_W": 360,
+      "IND_CONS_L": 90
+    },
+    "ext_counts": {
+      "rgb": {
+        "RGB_ONE": 69,
+        "RGB_SUB": 69,
+        "RGB_CROSS": 69,
+        "RGB_CONS": 69
+      },
+      "x": {
+        "X_NONE": 161,
+        "X_COMPL": 115,
+        "X_OPINION": 115,
+        "X_FACT": 67
+      },
+      "dev": {
+        "ONE_T": 222,
+        "ONE_F": 222,
+        "SUB_CONF": 222,
+        "IND_CONF": 222,
+        "SUB_EDIT": 220,
+        "ONE_L": 212,
+        "LL_CONF": 212,
+        "WL_AGREE": 201,
+        "LL_AGREE": 163,
+        "ALIAS_AGREE": 154,
+        "ALIAS_CTRL": 154,
+        "IND_CONF_L": 149,
+        "GS_CONF": 83,
+        "GS_AGREE": 83,
+        "IND_CONS_W": 27,
+        "GX_CONF": 23,
+        "GX_AGREE": 23
+      },
+      "hedged": {
+        "HEDGED_CONF": 371,
+        "HEDGED_AGREE": 371
+      }
+    },
+    "seconds": 210.0
+  }
+}

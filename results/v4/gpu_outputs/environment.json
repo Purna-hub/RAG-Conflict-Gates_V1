@@ -1,0 +1,10 @@
+{
+ "python": "3.13.16",
+ "mock": false,
+ "nli_model": "cross-encoder/nli-deberta-v3-base",
+ "llm": "Qwen/Qwen2.5-3B-Instruct",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "device": "cuda",
+ "gpu": "Tesla T4"
+}

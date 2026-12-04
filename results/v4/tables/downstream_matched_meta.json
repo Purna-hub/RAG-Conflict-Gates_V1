@@ -1,0 +1,8 @@
+{
+ "rasa_dev_flag_rate": 0.6519685039370079,
+ "nli_cov_threshold": 0.0001237046380992,
+ "nli_dev_flag_rate": 0.6519685039370079,
+ "n_dev_sets": 635,
+ "NLI_threshold_devF1": 1.71673691511387e-05,
+ "nli_devF1_dev_flag_rate": 0.984251968503937
+}

@@ -1,0 +1,69 @@
+{
+ "rgb_true_vs_counterfactual_similarity": {
+  "mean": 0.949,
+  "n": 395
+ },
+ "similarity_seed0": {
+  "SUB_CONF": {
+   "mean": 0.946,
+   "n": 600
+  },
+  "SUB_EDIT": {
+   "mean": 0.976,
+   "n": 600
+  },
+  "IND_CONF": {
+   "mean": 0.05,
+   "n": 600
+  },
+  "WL_AGREE": {
+   "mean": 0.063,
+   "n": 600
+  },
+  "ALIAS_AGREE": {
+   "mean": 0.057,
+   "n": 542
+  },
+  "GS_CONF": {
+   "mean": 0.049,
+   "n": 600
+  },
+  "GS_AGREE": {
+   "mean": 0.116,
+   "n": 600
+  },
+  "GX_CONF": {
+   "mean": 0.076,
+   "n": 562
+  },
+  "GX_AGREE": {
+   "mean": 0.123,
+   "n": 562
+  },
+  "LL_CONF": {
+   "mean": 0.048,
+   "n": 600
+  },
+  "LL_AGREE": {
+   "mean": 0.129,
+   "n": 600
+  }
+ },
+ "median_words": {
+  "retrieved_true": 100.0,
+  "llm_counter": 96.0,
+  "llm_true": 75.0,
+  "chatgpt_anchor": 75.0
+ },
+ "latency_ms_per_set_1core": {
+  "RASA": 0.84,
+  "all_features": 9.58
+ },
+ "latency_method": "single process, one core, time.perf_counter over 2,000 (RASA) / 500 (all features) evidence sets of k=4 passages after 50 warm-up sets; includes subject selection and BM25",
+ "hardware": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "python": "3.13.18",
+  "logical_cpus": 2,
+  "gpu": "none"
+ }
+}

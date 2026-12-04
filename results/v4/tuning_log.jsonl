@@ -1,0 +1,575 @@
+{"tag": "s0f0:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9815649433460862}
+{"tag": "s0f0:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9827133786030487}
+{"tag": "s0f0:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9827868250439009}
+{"tag": "s0f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9902115925191461}
+{"tag": "s0f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9902316233666513}
+{"tag": "s0f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9890631572621837}
+{"tag": "s0f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9896574057381701}
+{"tag": "s0f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.95869816979288}
+{"tag": "s0f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9616419648953689}
+{"tag": "s0f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9598211297211177}
+{"tag": "s0f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9591048452959527}
+{"tag": "s0f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6479351606973232}
+{"tag": "s0f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6372983168296533}
+{"tag": "s0f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6461891191886886}
+{"tag": "s0f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6297520689395958}
+{"tag": "s0f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9846298802031013}
+{"tag": "s0f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9836124949600564}
+{"tag": "s0f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9832964306947947}
+{"tag": "s0f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9819330832154499}
+{"tag": "s0f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9790332056627009}
+{"tag": "s0f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9793966338639761}
+{"tag": "s0f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9795072629148824}
+{"tag": "s0f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9786302334602508}
+{"tag": "s0f1:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9871335189525202}
+{"tag": "s0f1:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9874873972584447}
+{"tag": "s0f1:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9875141050551182}
+{"tag": "s0f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9912799043860878}
+{"tag": "s0f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9902316233666513}
+{"tag": "s0f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9903918701466926}
+{"tag": "s0f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9897575599756959}
+{"tag": "s0f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9705667037716739}
+{"tag": "s0f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9706569591945204}
+{"tag": "s0f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9715177285050025}
+{"tag": "s0f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9704296492406845}
+{"tag": "s0f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6413393499903429}
+{"tag": "s0f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6444612224114621}
+{"tag": "s0f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6388846943971345}
+{"tag": "s0f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6299755939107684}
+{"tag": "s0f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9906045335627623}
+{"tag": "s0f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9879936087651222}
+{"tag": "s0f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.989712570013871}
+{"tag": "s0f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9869840043544678}
+{"tag": "s0f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9796430928893616}
+{"tag": "s0f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9793712640727565}
+{"tag": "s0f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9794221460266236}
+{"tag": "s0f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9794620264769519}
+{"tag": "s0f2:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9905788247234073}
+{"tag": "s0f2:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9906188864184177}
+{"tag": "s0f2:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9903518084516822}
+{"tag": "s0f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9927421562539644}
+{"tag": "s0f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9913266430302667}
+{"tag": "s0f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9922814467613458}
+{"tag": "s0f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9904786704858816}
+{"tag": "s0f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9591437480386462}
+{"tag": "s0f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9585962382068385}
+{"tag": "s0f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9586129305797596}
+{"tag": "s0f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9582156521042405}
+{"tag": "s0f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.629162353347136}
+{"tag": "s0f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6328556331953071}
+{"tag": "s0f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.628012134805613}
+{"tag": "s0f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6224820997239475}
+{"tag": "s0f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9860482085346215}
+{"tag": "s0f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9874374568668047}
+{"tag": "s0f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9857426817345295}
+{"tag": "s0f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9848854094778008}
+{"tag": "s0f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9793189444505234}
+{"tag": "s0f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9780984425721267}
+{"tag": "s0f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9779525476893898}
+{"tag": "s0f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9774255024255024}
+{"tag": "s0f3:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9859049603055372}
+{"tag": "s0f3:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9873939199700872}
+{"tag": "s0f3:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9880549379377574}
+{"tag": "s0f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9925986018468442}
+{"tag": "s0f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9927488332031329}
+{"tag": "s0f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9933764664249611}
+{"tag": "s0f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9911063037077099}
+{"tag": "s0f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9513551647747648}
+{"tag": "s0f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.957143144411265}
+{"tag": "s0f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9559416442956394}
+{"tag": "s0f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9562700878418913}
+{"tag": "s0f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6472933298820196}
+{"tag": "s0f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6353386147516417}
+{"tag": "s0f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6421231710307622}
+{"tag": "s0f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6329612953325523}
+{"tag": "s0f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9864257785891392}
+{"tag": "s0f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9872534127135502}
+{"tag": "s0f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9869179313915153}
+{"tag": "s0f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9867510422059345}
+{"tag": "s0f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.984363765395785}
+{"tag": "s0f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.985512321296841}
+{"tag": "s0f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9840621527485971}
+{"tag": "s0f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9840509473251722}
+{"tag": "s0f4:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9862254538656199}
+{"tag": "s0f4:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.986766286748259}
+{"tag": "s0f4:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9870066569183209}
+{"tag": "s0f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9898243294673797}
+{"tag": "s0f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9903785162483558}
+{"tag": "s0f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9892834965847404}
+{"tag": "s0f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9898243294673797}
+{"tag": "s0f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9635555422016571}
+{"tag": "s0f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9614523032136155}
+{"tag": "s0f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9626591617758014}
+{"tag": "s0f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9627927007591692}
+{"tag": "s0f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6394693870384351}
+{"tag": "s0f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6293663195968606}
+{"tag": "s0f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6322739802995452}
+{"tag": "s0f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6277246150334487}
+{"tag": "s0f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.990249855143715}
+{"tag": "s0f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9902217618035924}
+{"tag": "s0f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9898477692132109}
+{"tag": "s0f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9886379997541832}
+{"tag": "s0f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9820098046564623}
+{"tag": "s0f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9812508432904067}
+{"tag": "s0f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9809669355201415}
+{"tag": "s0f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9802885552373957}
+{"tag": "s1f0:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9858982833563688}
+{"tag": "s1f0:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9869599182741422}
+{"tag": "s1f0:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9873071196308982}
+{"tag": "s1f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9897375291281906}
+{"tag": "s1f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9886825711595858}
+{"tag": "s1f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9883086620061561}
+{"tag": "s1f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9886558633629122}
+{"tag": "s1f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9502600671701087}
+{"tag": "s1f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9573309563394294}
+{"tag": "s1f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9569336778639105}
+{"tag": "s1f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9574745107465497}
+{"tag": "s1f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6408225087073965}
+{"tag": "s1f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.62897940238293}
+{"tag": "s1f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6393584795035911}
+{"tag": "s1f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6216208670403228}
+{"tag": "s1f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9884727331104426}
+{"tag": "s1f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.99030669579602}
+{"tag": "s1f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9889473647474332}
+{"tag": "s1f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9901601183787142}
+{"tag": "s1f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9792455676735823}
+{"tag": "s1f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9788046467035562}
+{"tag": "s1f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9790285138627305}
+{"tag": "s1f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9782323254444494}
+{"tag": "s1f1:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9853975121687398}
+{"tag": "s1f1:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9861653613231042}
+{"tag": "s1f1:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.986439116239008}
+{"tag": "s1f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9877811830218537}
+{"tag": "s1f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9864591470865133}
+{"tag": "s1f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9888962335329741}
+{"tag": "s1f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9851838497953516}
+{"tag": "s1f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9499767675856006}
+{"tag": "s1f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9494335636518012}
+{"tag": "s1f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9523451367369656}
+{"tag": "s1f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9512353293152955}
+{"tag": "s1f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6420771982936562}
+{"tag": "s1f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.639226985000688}
+{"tag": "s1f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6413891564607128}
+{"tag": "s1f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6385028209715151}
+{"tag": "s1f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9917985413513142}
+{"tag": "s1f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9903364524563093}
+{"tag": "s1f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9903846153846154}
+{"tag": "s1f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9895090821521949}
+{"tag": "s1f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9767707144133727}
+{"tag": "s1f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9765400172886067}
+{"tag": "s1f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9758433666825935}
+{"tag": "s1f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9758451903752794}
+{"tag": "s1f2:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9831407033498254}
+{"tag": "s1f2:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9844894470818393}
+{"tag": "s1f2:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9851704958970147}
+{"tag": "s1f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9889362952279844}
+{"tag": "s1f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.988929618278816}
+{"tag": "s1f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9893636199747611}
+{"tag": "s1f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9870333647149945}
+{"tag": "s1f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9518675426823976}
+{"tag": "s1f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9559788741328312}
+{"tag": "s1f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9521947131916485}
+{"tag": "s1f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9512382402232772}
+{"tag": "s1f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6521051928981445}
+{"tag": "s1f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6515374004360788}
+{"tag": "s1f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6453041427490767}
+{"tag": "s1f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6317465402927958}
+{"tag": "s1f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9914136964357229}
+{"tag": "s1f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9906483335558226}
+{"tag": "s1f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9916290659902995}
+{"tag": "s1f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9900983402304988}
+{"tag": "s1f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9750223745282945}
+{"tag": "s1f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9744494510007516}
+{"tag": "s1f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9741724330313903}
+{"tag": "s1f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9728735480771467}
+{"tag": "s1f3:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9893836508222663}
+{"tag": "s1f3:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9907056867576067}
+{"tag": "s1f3:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9913867355727821}
+{"tag": "s1f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9923482162530297}
+{"tag": "s1f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9923816009988717}
+{"tag": "s1f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9918407681162325}
+{"tag": "s1f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9912865813352563}
+{"tag": "s1f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9639411360161314}
+{"tag": "s1f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9646622465263173}
+{"tag": "s1f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9645186921191968}
+{"tag": "s1f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9620949595710727}
+{"tag": "s1f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6397208674752983}
+{"tag": "s1f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6405237599966268}
+{"tag": "s1f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6370521722019986}
+{"tag": "s1f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6260980477589285}
+{"tag": "s1f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9883185287214156}
+{"tag": "s1f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9879162040225442}
+{"tag": "s1f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.98743481988503}
+{"tag": "s1f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9870500639503016}
+{"tag": "s1f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9813683915901592}
+{"tag": "s1f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9806365468045174}
+{"tag": "s1f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9815778324358211}
+{"tag": "s1f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.979874508029684}
+{"tag": "s1f4:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9882485694636407}
+{"tag": "s1f4:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9885957708203967}
+{"tag": "s1f4:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9885356782778812}
+{"tag": "s1f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9925351708297444}
+{"tag": "s1f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9907924870967958}
+{"tag": "s1f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.992214677269662}
+{"tag": "s1f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9901448230274623}
+{"tag": "s1f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9680311949483705}
+{"tag": "s1f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9671737684313273}
+{"tag": "s1f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.969313156232137}
+{"tag": "s1f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9678088991846927}
+{"tag": "s1f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6420414329329488}
+{"tag": "s1f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.636475841353349}
+{"tag": "s1f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.646082253140219}
+{"tag": "s1f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6298802367797391}
+{"tag": "s1f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.987370456058061}
+{"tag": "s1f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9865341207210442}
+{"tag": "s1f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9870852216904891}
+{"tag": "s1f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.987101068044243}
+{"tag": "s1f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9774927180569254}
+{"tag": "s1f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.976854659296805}
+{"tag": "s1f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.976556042292608}
+{"tag": "s1f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.976406045732896}
+{"tag": "s2f0:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9848299714894271}
+{"tag": "s2f0:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9843759389459769}
+{"tag": "s2f0:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9842156921659355}
+{"tag": "s2f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9876009053943072}
+{"tag": "s2f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9874139508175924}
+{"tag": "s2f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.986993303019984}
+{"tag": "s2f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9861586843739358}
+{"tag": "s2f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9567500617617798}
+{"tag": "s2f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9580921285446253}
+{"tag": "s2f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9584460068505498}
+{"tag": "s2f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9573142639665083}
+{"tag": "s2f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6265657656894311}
+{"tag": "s2f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.617185293453087}
+{"tag": "s2f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6134235722758855}
+{"tag": "s2f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6162532480370558}
+{"tag": "s2f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9871932017172231}
+{"tag": "s2f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.988480059876857}
+{"tag": "s2f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9874544568717166}
+{"tag": "s2f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.98771394678868}
+{"tag": "s2f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9799007172163238}
+{"tag": "s2f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9802843809702778}
+{"tag": "s2f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9798514350774604}
+{"tag": "s2f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9787939417052174}
+{"tag": "s2f1:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9876877057334963}
+{"tag": "s2f1:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9886425094645754}
+{"tag": "s2f1:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9890898650588573}
+{"tag": "s2f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9907958255713799}
+{"tag": "s2f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9896240209923282}
+{"tag": "s2f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9892834965847405}
+{"tag": "s2f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9891699884488779}
+{"tag": "s2f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9555265108266731}
+{"tag": "s2f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9561958749808037}
+{"tag": "s2f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9557017807423431}
+{"tag": "s2f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9594709185478971}
+{"tag": "s2f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6350434847816344}
+{"tag": "s2f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6278271211801493}
+{"tag": "s2f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6324973535930969}
+{"tag": "s2f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6302686168403907}
+{"tag": "s2f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.985439966237603}
+{"tag": "s2f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9860974261403964}
+{"tag": "s2f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9844773193772791}
+{"tag": "s2f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9858236298413552}
+{"tag": "s2f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.974303375131298}
+{"tag": "s2f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9752502347058307}
+{"tag": "s2f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9750242742082638}
+{"tag": "s2f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9742442850430222}
+{"tag": "s2f2:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9864992087815235}
+{"tag": "s2f2:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9861520074247675}
+{"tag": "s2f2:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9862521616622933}
+{"tag": "s2f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.988929618278816}
+{"tag": "s2f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9888428179396271}
+{"tag": "s2f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9884088162436818}
+{"tag": "s2f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9888895565838057}
+{"tag": "s2f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9607884484074387}
+{"tag": "s2f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9600855524762021}
+{"tag": "s2f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9596203023121929}
+{"tag": "s2f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.95671834625323}
+{"tag": "s2f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6206187140772718}
+{"tag": "s2f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6052928667535261}
+{"tag": "s2f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.622351170295476}
+{"tag": "s2f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6124854001512349}
+{"tag": "s2f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9833535098213937}
+{"tag": "s2f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9842570141401089}
+{"tag": "s2f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9831884294645361}
+{"tag": "s2f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9826594622995516}
+{"tag": "s2f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9790337978680737}
+{"tag": "s2f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9773993586520772}
+{"tag": "s2f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9785159743837428}
+{"tag": "s2f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.975701839120717}
+{"tag": "s2f3:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9839285833516949}
+{"tag": "s2f3:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.985277327083709}
+{"tag": "s2f3:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9856712670846437}
+{"tag": "s2f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9893502660764244}
+{"tag": "s2f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9889763569229947}
+{"tag": "s2f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9897909447215378}
+{"tag": "s2f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9896974674331804}
+{"tag": "s2f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9595237856467135}
+{"tag": "s2f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9579376301600195}
+{"tag": "s2f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9601004175149005}
+{"tag": "s2f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9577337197602549}
+{"tag": "s2f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6283248836724773}
+{"tag": "s2f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6219997916521981}
+{"tag": "s2f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6253958608236683}
+{"tag": "s2f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6213469685394819}
+{"tag": "s2f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9903031460518091}
+{"tag": "s2f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9889436766442115}
+{"tag": "s2f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9892214737134523}
+{"tag": "s2f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9865372595319118}
+{"tag": "s2f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9803555209549759}
+{"tag": "s2f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9782164636971955}
+{"tag": "s2f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.979672468442418}
+{"tag": "s2f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9771617638881165}
+{"tag": "s2f4:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9825331009755023}
+{"tag": "s2f4:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9828602714847533}
+{"tag": "s2f4:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9830004874172892}
+{"tag": "s2f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9866327477648913}
+{"tag": "s2f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9859984375938946}
+{"tag": "s2f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9863055772556403}
+{"tag": "s2f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9858181599663481}
+{"tag": "s2f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9653723340161465}
+{"tag": "s2f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9640585880494303}
+{"tag": "s2f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9646192312326787}
+{"tag": "s2f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9628435822254355}
+{"tag": "s2f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6347677008611466}
+{"tag": "s2f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6232807759089395}
+{"tag": "s2f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6369135520984969}
+{"tag": "s2f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.628259992633776}
+{"tag": "s2f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9840810635424522}
+{"tag": "s2f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9827016503849729}
+{"tag": "s2f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9821211217707}
+{"tag": "s2f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.98173527193644}
+{"tag": "s2f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9747716280564839}
+{"tag": "s2f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9739297167589871}
+{"tag": "s2f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9746996778124135}
+{"tag": "s2f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9731092970928363}
+{"tag": "s3f0:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9786337626611649}
+{"tag": "s3f0:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.979795551816464}
+{"tag": "s3f0:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9799357677490002}
+{"tag": "s3f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9858982833563688}
+{"tag": "s3f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9854242199654134}
+{"tag": "s3f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9857046518304856}
+{"tag": "s3f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9850169260661419}
+{"tag": "s3f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9545062526951273}
+{"tag": "s3f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9605416662488174}
+{"tag": "s3f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9616213885295386}
+{"tag": "s3f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9602241008721348}
+{"tag": "s3f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6299638802176856}
+{"tag": "s3f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6338728279786734}
+{"tag": "s3f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6296254730793668}
+{"tag": "s3f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.625238266250449}
+{"tag": "s3f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9874357717064007}
+{"tag": "s3f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9883215005939391}
+{"tag": "s3f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9872406696317577}
+{"tag": "s3f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9869108953286003}
+{"tag": "s3f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9752401654158147}
+{"tag": "s3f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9727736387276213}
+{"tag": "s3f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9749765636563986}
+{"tag": "s3f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9701010732292084}
+{"tag": "s3f1:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9871068111558466}
+{"tag": "s3f1:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.987734444377675}
+{"tag": "s3f1:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9878479525135375}
+{"tag": "s3f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9918073833703904}
+{"tag": "s3f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9909927955718473}
+{"tag": "s3f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9912398426910776}
+{"tag": "s3f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9899645453999159}
+{"tag": "s3f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9581021439683779}
+{"tag": "s3f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9609548705005708}
+{"tag": "s3f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9597296503281721}
+{"tag": "s3f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9599783666846944}
+{"tag": "s3f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6233154693384989}
+{"tag": "s3f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6080603596679452}
+{"tag": "s3f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6130874338794546}
+{"tag": "s3f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6087089583123221}
+{"tag": "s3f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9874749167950534}
+{"tag": "s3f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9870819320936347}
+{"tag": "s3f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9870158550199448}
+{"tag": "s3f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9859534052298264}
+{"tag": "s3f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9767729540953087}
+{"tag": "s3f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9761614397793998}
+{"tag": "s3f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9753880797575638}
+{"tag": "s3f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9754851871811202}
+{"tag": "s3f2:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9787472707970274}
+{"tag": "s3f2:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9800960145290414}
+{"tag": "s3f2:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.980523339275818}
+{"tag": "s3f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9854509277620869}
+{"tag": "s3f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9857046518304856}
+{"tag": "s3f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9859850836955578}
+{"tag": "s3f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9865526243748707}
+{"tag": "s3f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9609047933818081}
+{"tag": "s3f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9623954222836502}
+{"tag": "s3f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9617928276212033}
+{"tag": "s3f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9652364641547984}
+{"tag": "s3f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.631673140954495}
+{"tag": "s3f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6083934517203108}
+{"tag": "s3f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6243843645948945}
+{"tag": "s3f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6033539123196449}
+{"tag": "s3f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9875156076581576}
+{"tag": "s3f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9868392758046615}
+{"tag": "s3f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9865514012208657}
+{"tag": "s3f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9870994034406215}
+{"tag": "s3f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9780625438952497}
+{"tag": "s3f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9780923723275307}
+{"tag": "s3f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9770248760086304}
+{"tag": "s3f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9766389141727536}
+{"tag": "s3f3:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9870200108166577}
+{"tag": "s3f3:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9881617691244516}
+{"tag": "s3f3:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.988495616582871}
+{"tag": "s3f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9914334742169607}
+{"tag": "s3f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9913800586236138}
+{"tag": "s3f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9909460569276685}
+{"tag": "s3f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9912064579452357}
+{"tag": "s3f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9521429668355935}
+{"tag": "s3f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9559354739632367}
+{"tag": "s3f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9548220926894082}
+{"tag": "s3f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.954399775654508}
+{"tag": "s3f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6264037748567577}
+{"tag": "s3f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6212386248736097}
+{"tag": "s3f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6233956858779912}
+{"tag": "s3f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6153724300640377}
+{"tag": "s3f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9872691270643749}
+{"tag": "s3f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.985943714189417}
+{"tag": "s3f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9849662959218066}
+{"tag": "s3f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9847876643073812}
+{"tag": "s3f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9789679527377141}
+{"tag": "s3f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.978839602333777}
+{"tag": "s3f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9794061776882993}
+{"tag": "s3f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9771343755386134}
+{"tag": "s3f4:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9821725457204094}
+{"tag": "s3f4:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9829804565697841}
+{"tag": "s3f4:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.983254211485688}
+{"tag": "s3f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9862655155606301}
+{"tag": "s3f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9855577589487811}
+{"tag": "s3f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9849234487777844}
+{"tag": "s3f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9853040348803825}
+{"tag": "s3f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9655519500030046}
+{"tag": "s3f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9621750829610934}
+{"tag": "s3f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9620882826219044}
+{"tag": "s3f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9611201249924884}
+{"tag": "s3f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6456113450783143}
+{"tag": "s3f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6368552735862251}
+{"tag": "s3f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6352028262547462}
+{"tag": "s3f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6101502052177277}
+{"tag": "s3f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9869599976516944}
+{"tag": "s3f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9869945315562186}
+{"tag": "s3f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9864419890838328}
+{"tag": "s3f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9848275290473305}
+{"tag": "s3f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9801163571488087}
+{"tag": "s3f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9799006994172339}
+{"tag": "s3f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9800644032407475}
+{"tag": "s3f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9778627338538527}
+{"tag": "s4f0:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9890765111605204}
+{"tag": "s4f0:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9889229413296476}
+{"tag": "s4f0:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9884422009895237}
+{"tag": "s4f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9932228965940882}
+{"tag": "s4f0:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9937704064258959}
+{"tag": "s4f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9940040996467894}
+{"tag": "s4f0:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9935367132050024}
+{"tag": "s4f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9637174582189906}
+{"tag": "s4f0:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9665551616155545}
+{"tag": "s4f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9661946063604617}
+{"tag": "s4f0:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9630931634717466}
+{"tag": "s4f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.64517062494081}
+{"tag": "s4f0:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6422540941918422}
+{"tag": "s4f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6352863391313193}
+{"tag": "s4f0:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6373487805990199}
+{"tag": "s4f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9920010242056267}
+{"tag": "s4f0:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.990994356346392}
+{"tag": "s4f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.991008386560458}
+{"tag": "s4f0:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9898193259183652}
+{"tag": "s4f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9778120692177957}
+{"tag": "s4f0:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9770689097504063}
+{"tag": "s4f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9772903173637478}
+{"tag": "s4f0:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9768734934655875}
+{"tag": "s4f1:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.98837543149784}
+{"tag": "s4f1:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9886959250579226}
+{"tag": "s4f1:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9883420467519981}
+{"tag": "s4f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9929291108306793}
+{"tag": "s4f1:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9917873525228853}
+{"tag": "s4f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9924884321855658}
+{"tag": "s4f1:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9911864270977304}
+{"tag": "s4f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9566286945709622}
+{"tag": "s4f1:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9575788348297624}
+{"tag": "s4f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9573710440147867}
+{"tag": "s4f1:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9599265358925119}
+{"tag": "s4f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6206225270377208}
+{"tag": "s4f1:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6272135760133649}
+{"tag": "s4f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6277763123186494}
+{"tag": "s4f1:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6179161171194936}
+{"tag": "s4f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9845106831970456}
+{"tag": "s4f1:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9839356370350831}
+{"tag": "s4f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9836507517805327}
+{"tag": "s4f1:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9844315484041151}
+{"tag": "s4f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9811474537758289}
+{"tag": "s4f1:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9809109182518031}
+{"tag": "s4f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9812880451716356}
+{"tag": "s4f1:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9804026993547995}
+{"tag": "s4f2:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9897842677723695}
+{"tag": "s4f2:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9898643911623901}
+{"tag": "s4f2:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.989844360314885}
+{"tag": "s4f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9932763121874353}
+{"tag": "s4f2:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9937704064258959}
+{"tag": "s4f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9932963430349404}
+{"tag": "s4f2:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9930359420173733}
+{"tag": "s4f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9576117077997399}
+{"tag": "s4f2:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9605951509438378}
+{"tag": "s4f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9578423605470148}
+{"tag": "s4f2:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9600402472330026}
+{"tag": "s4f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6365182554794235}
+{"tag": "s4f2:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6297167516782255}
+{"tag": "s4f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6301354393962557}
+{"tag": "s4f2:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.620727995441342}
+{"tag": "s4f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.986918180428347}
+{"tag": "s4f2:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9860616947644925}
+{"tag": "s4f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9862302122277661}
+{"tag": "s4f2:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9856621172742561}
+{"tag": "s4f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9740668319858168}
+{"tag": "s4f2:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9724185758608569}
+{"tag": "s4f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9741513701875316}
+{"tag": "s4f2:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9709370080545324}
+{"tag": "s4f3:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.9874206277667608}
+{"tag": "s4f3:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.9879814914969052}
+{"tag": "s4f3:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.9879681375985685}
+{"tag": "s4f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9933163738824456}
+{"tag": "s4f3:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9921145230321362}
+{"tag": "s4f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9931561271024044}
+{"tag": "s4f3:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9921545847271465}
+{"tag": "s4f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9620776798339301}
+{"tag": "s4f3:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9649708675551811}
+{"tag": "s4f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9641100982446992}
+{"tag": "s4f3:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9613272227069273}
+{"tag": "s4f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6393667143340726}
+{"tag": "s4f3:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6271718030023558}
+{"tag": "s4f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6240233363039108}
+{"tag": "s4f3:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.614577936208576}
+{"tag": "s4f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9873560478884721}
+{"tag": "s4f3:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9860728275061657}
+{"tag": "s4f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9851747459465435}
+{"tag": "s4f3:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9851367501882518}
+{"tag": "s4f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9799939427091543}
+{"tag": "s4f3:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9799923974818977}
+{"tag": "s4f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9797400103633241}
+{"tag": "s4f3:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9792197838536113}
+{"tag": "s4f4:EC_LR", "params": {"C": 0.1}, "inner_val_auroc": 0.98415559962342}
+{"tag": "s4f4:EC_LR", "params": {"C": 1.0}, "inner_val_auroc": 0.984950156574458}
+{"tag": "s4f4:EC_LR", "params": {"C": 10.0}, "inner_val_auroc": 0.984863356235269}
+{"tag": "s4f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9882151847177988}
+{"tag": "s4f4:GBM_STD", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9889963877704999}
+{"tag": "s4f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9883687545486716}
+{"tag": "s4f4:GBM_STD", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9888494948887955}
+{"tag": "s4f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9590496177584984}
+{"tag": "s4f4:SCAG_plus", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9592286888647896}
+{"tag": "s4f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9600989409701304}
+{"tag": "s4f4:SCAG_plus", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9576187224699093}
+{"tag": "s4f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.6332383635541998}
+{"tag": "s4f4:STYLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.6290353329944077}
+{"tag": "s4f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.6296814099305201}
+{"tag": "s4f4:STYLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.6194465627294808}
+{"tag": "s4f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9898428232502966}
+{"tag": "s4f4:ORACLE_CONF", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.988914308309326}
+{"tag": "s4f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9886583488674237}
+{"tag": "s4f4:ORACLE_CONF", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.989099658250014}
+{"tag": "s4f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 3}, "inner_val_auroc": 0.9797933774733012}
+{"tag": "s4f4:ORACLE_MATCHED", "params": {"learning_rate": 0.05, "max_depth": 6}, "inner_val_auroc": 0.9798594246999397}
+{"tag": "s4f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 3}, "inner_val_auroc": 0.9795856637315534}
+{"tag": "s4f4:ORACLE_MATCHED", "params": {"learning_rate": 0.1, "max_depth": 6}, "inner_val_auroc": 0.9792525559798105}

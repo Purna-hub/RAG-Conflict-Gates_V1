@@ -1,0 +1,15 @@
+cff-version: 1.0.0
+message: "If you use this code, please cite the accompanying article."
+title: "Code and results for: Cross-construction evaluation of lightweight knowledge-conflict detection in retrieval-augmented generation"
+authors:
+  - family-names: "Munigadapa"
+    given-names: "Purnachary"
+    affiliation: "School of Engineering, Anurag University, Venkatapur, Ghatkesar, Medchal–Malkajgiri District, Hyderabad, Telangana 500088, India"
+    email: "purnachary@gmail.com"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+keywords:
+  - retrieval-augmented generation
+  - knowledge conflicts
+  - evaluation validity
